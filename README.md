@@ -1,2 +1,5 @@
-# miss-u-dear-message
-A simple public page with a personal message.
+# 💌 A little message for you
+
+## Miss u Dear 🥺
+
+A little message, just for you.
